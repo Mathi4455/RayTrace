@@ -11,7 +11,7 @@ int main(){
 
 
 
-    TDT4102::AnimationWindow window{0,0,WINDOW_WIDTH, WINDOW_HEIGHT, "Tittel Vindu"};
+    TDT4102::AnimationWindow window{0,0,WINDOW_WIDTH, WINDOW_HEIGHT, "RayTrace"};
     Player player;
     Map map;
 
