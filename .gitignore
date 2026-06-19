@@ -1,0 +1,19 @@
+# Build output
+build/
+
+# Meson subproject downloads (keep .wrap files, ignore extracted sources)
+subprojects/*/
+!subprojects/*.wrap
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Compiled binaries
+*.o
+*.a
+*.so
+*.dylib
+program
